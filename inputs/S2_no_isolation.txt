@@ -1,0 +1,6 @@
+# S2: C3 removed, VM4 can use any rack
+RACKS 3 RackA RackB RackC
+VMS 4 VM1 VM2 VM3 VM4
+DIFFERENT VM1 VM2
+NOT_BOTH VM3 VM4 RackC
+END

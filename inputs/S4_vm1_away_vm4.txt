@@ -1,0 +1,9 @@
+# S4: like S3 (VM4 only on RackA), plus a new Anti-Affinity rule:
+# VM1 and VM4 must be on different racks
+RACKS 3 RackA RackB RackC
+VMS 4 VM1 VM2 VM3 VM4
+DIFFERENT VM1 VM2
+NOT_BOTH VM3 VM4 RackC
+ONLY VM4 1 RackA
+DIFFERENT VM1 VM4
+END

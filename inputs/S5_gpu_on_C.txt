@@ -1,0 +1,9 @@
+# S5: VM3 and VM4 need a GPU that exists only on RackC,
+# but C2 forbids both on RackC -> no solution
+RACKS 3 RackA RackB RackC
+VMS 4 VM1 VM2 VM3 VM4
+DIFFERENT VM1 VM2
+NOT_BOTH VM3 VM4 RackC
+ONLY VM3 1 RackC
+ONLY VM4 1 RackC
+END

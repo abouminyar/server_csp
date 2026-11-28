@@ -1,0 +1,11 @@
+scenario,algorithm,found(1=yes),nodes,backtracks,time_sec
+S1_base.txt,NAIVE,1,4,0,4e-007
+S1_base.txt,MRV_FC,1,4,0,1.2e-006
+S2_no_isolation.txt,NAIVE,1,4,0,1.2e-006
+S2_no_isolation.txt,MRV_FC,1,4,0,2.8e-006
+S3_vm4_only_A.txt,NAIVE,1,4,0,6e-007
+S3_vm4_only_A.txt,MRV_FC,1,4,0,3.5e-006
+S4_vm1_away_vm4.txt,NAIVE,1,13,9,2.2e-006
+S4_vm1_away_vm4.txt,MRV_FC,1,4,0,3.9e-006
+S5_gpu_on_C.txt,NAIVE,0,15,16,1.8e-006
+S5_gpu_on_C.txt,MRV_FC,0,1,1,1.9e-006

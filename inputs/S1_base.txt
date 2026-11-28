@@ -1,0 +1,10 @@
+# S1: the original problem from the assignment
+RACKS 3 RackA RackB RackC
+VMS 4 VM1 VM2 VM3 VM4
+# C1 Anti-Affinity: VM1 and VM2 on different racks
+DIFFERENT VM1 VM2
+# C2 Capacity: VM3 and VM4 not both on RackC
+NOT_BOTH VM3 VM4 RackC
+# C3 Network Isolation: VM4 only on RackA or RackB
+ONLY VM4 2 RackA RackB
+END
